@@ -10,3 +10,4 @@ dist/
 # Env and local data
 .env
 *.db
+.local-ci/
